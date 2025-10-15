@@ -1,0 +1,39 @@
+{
+  "name": "Introduction",
+  "description": "From Many, as One. Book 0. Shard 0.",
+  "image": "ipfs://bafybeidkxcjvosud5lrpeunb23r7n66jxvufuk242rz6k6mpo4s2ag6muy",
+  "attributes": [
+    {
+      "trait_type": "Entry Index",
+      "value": "1"
+    },
+    {
+      "trait_type": "Author",
+      "value": "Ricardo Pintos"
+    },
+    {
+      "trait_type": "Project",
+      "value": "Lokapal"
+    },
+    {
+      "trait_type": "Title",
+      "value": "Shard 1"
+    },
+    {
+      "trait_type": "Work Type",
+      "value": "Web Serial"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "Political Fantasy"
+    },
+    {
+      "trait_type": "Content Hash",
+      "value": "0x706f41814a420c7b98e1b03a42c2b4763dbf943f3d4bef13e5bbd227c2bc53c6"
+    },
+    {
+      "trait_type": "Creation Date",
+      "value": "2025-10-14"
+    }
+  ]
+}
